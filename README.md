@@ -1,4 +1,5 @@
-<h1 align="center">STRATA · La géologie belge dans votre poche</h1>
+<h1 align="center">STRATA · Cartographier. Prospecter. Découvrir.</h1>
+<p align="center">Cartographie géologique et prospection paléontologique en Belgique.</p>
 <p align="center"><strong>Android · Bêta 0.2.0 · Gratuite · Sans publicité, abonnement ni inscription</strong></p>
 
 **Le développement des fonctionnalités prévues pour la première version est terminé.** Avec la 0.2.0, STRATA entre en phase de stabilisation. Je cherche **25 bêta-testeurs** pour vérifier les cartes sur le terrain, repérer les bugs et tester l’application sur différents téléphones avant sa publication sur le Google Play Store.
