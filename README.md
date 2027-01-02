@@ -2,11 +2,14 @@
 <p align="center">Cartographie géologique et prospection paléontologique en Belgique.</p>
 <p align="center"><strong>Android · Bêta v0.2.1 · Gratuite · Sans publicité, abonnement ni inscription</strong></p>
 
-**Le développement des fonctionnalités prévues pour la première version est terminé.** La bêta v0.2.1 inaugure le nom PALEOSTRATA et une nouvelle icône. La phase de stabilisation se poursuit. Je cherche **25 bêta-testeurs** pour vérifier les cartes sur le terrain, repérer les bugs et tester l’application sur différents téléphones avant sa publication sur le Google Play Store.
+Repérez les formations susceptibles de contenir les fossiles que vous recherchez, comparez les cartes historiques au relief LiDAR et consignez vos observations sur le terrain.
 
-<p align="center"><a href="https://github.com/Raphrase/PALEOSTRATA/releases"><strong>Voir les versions Android disponibles</strong></a> · Android 8 ou plus récent</p>
+<p align="center">
+  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk"><img src="./telecharger.svg" width="344" alt="Télécharger PALEOSTRATA v0.2.1 pour Android"></a><br>
+  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk">PALEOSTRATA-0.2.1.apk</a> · 441,3 Mio · Android 8 ou plus récent
+</p>
 
-> **Vous utilisez la 0.2.0 ?** Gardez-la installée. PALEOSTRATA v0.2.1 s’installe à côté et démarre avec un carnet vide. Vérifiez le numéro de version avant le téléchargement.
+> **Vous utilisez déjà STRATA ?** Gardez l’ancienne application et exportez votre carnet en JSON avant d’installer PALEOSTRATA. Les deux applications cohabitent. La v0.2.1 démarre avec un carnet vide et ne permet pas encore de réimporter vos observations.
 
 <p align="center"><img src="./images/paleostrata.webp" width="760" alt="PALEOSTRATA · Cartographier. Prospecter. Découvrir."></p>
 
@@ -87,7 +90,12 @@ Vous pouvez aussi [télécharger le ZIP de la carte détaillée](https://github.
 
 ## Participer à la bêta
 
-<p align="center"><a href="https://github.com/Raphrase/PALEOSTRATA/releases"><strong>Voir les versions Android disponibles</strong></a> · Android 8 ou plus récent</p>
+**Le développement des fonctionnalités prévues pour la première version est terminé.** La bêta v0.2.1 inaugure le nom PALEOSTRATA et une nouvelle icône. La phase de stabilisation se poursuit. Je cherche **25 bêta-testeurs** pour vérifier les cartes sur le terrain, repérer les bugs et tester l’application sur différents téléphones avant sa publication sur le Google Play Store.
+
+<p align="center">
+  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk"><img src="./telecharger.svg" width="344" alt="Télécharger PALEOSTRATA v0.2.1 pour Android"></a><br>
+  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk">PALEOSTRATA-0.2.1.apk</a> · 441,3 Mio · Android 8 ou plus récent
+</p>
 
 Essayez PALEOSTRATA sur un secteur que vous connaissez. Comparez le tracé d’un sentier, testez la carte en mode avion ou vérifiez une fiche géologique. Pour [signaler un problème sur GitHub](https://github.com/Raphrase/PALEOSTRATA/issues), indiquez votre modèle de téléphone, votre version d’Android, les étapes suivies et le résultat obtenu. Les échanges sont publics. Pensez à masquer les coordonnées de vos sites.
 
@@ -102,7 +110,7 @@ Créateur de PALEOSTRATA
 <summary><strong>Installer PALEOSTRATA v0.2.1</strong></summary>
 
 1. Si vous utilisez la 0.2.0, gardez-la installée et exportez votre carnet en JSON par précaution. La nouvelle application ne récupère pas automatiquement vos notes, photos et parcours. La réimportation du JSON reste indisponible.
-2. Dans les versions publiées, choisissez **PALEOSTRATA-0.2.1.apk** dès sa mise en ligne. Prévoyez au moins 3 Go libres et davantage pour la carte détaillée facultative.
+2. [Téléchargez PALEOSTRATA-0.2.1.apk](https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk). Prévoyez au moins 3 Go libres et davantage pour la carte détaillée facultative.
 3. Ouvrez le fichier depuis **Téléchargements**. Si Android demande une autorisation d’installation, limitez-la à cette opération et retirez-la ensuite.
 4. Laissez l’application préparer les cartes, choisissez votre langue et lancez la visite guidée. Pour retrouver la carte détaillée, importez à nouveau son ZIP ou téléchargez-la dans l’application.
 
