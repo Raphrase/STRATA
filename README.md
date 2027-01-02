@@ -4,7 +4,7 @@
 
 **Le développement des fonctionnalités prévues pour la première version est terminé.** La bêta v0.2.1 inaugure le nom PALEOSTRATA et une nouvelle icône. La phase de stabilisation se poursuit. Je cherche **25 bêta-testeurs** pour vérifier les cartes sur le terrain, repérer les bugs et tester l’application sur différents téléphones avant sa publication sur le Google Play Store.
 
-<p align="center"><a href="https://github.com/Raphrase/STRATA/releases"><strong>Voir les versions Android disponibles</strong></a> · Android 8 ou plus récent</p>
+<p align="center"><a href="https://github.com/Raphrase/PALEOSTRATA/releases"><strong>Voir les versions Android disponibles</strong></a> · Android 8 ou plus récent</p>
 
 > **Vous utilisez la 0.2.0 ?** Gardez-la installée. PALEOSTRATA v0.2.1 s’installe à côté et démarre avec un carnet vide. Vérifiez le numéro de version avant le téléchargement.
 
@@ -75,7 +75,7 @@ Un creux visible sur une vieille carte correspond-il à une ancienne excavation 
 
 Le **fond routier corrigé** est intégré à l’APK. Pour ajouter les bâtiments, les bois, les champs, les cours d’eau, les voies ferrées et le RAVeL, ouvrez **Fonds de carte → Belgique détaillée → Télécharger la carte**. Le complément facultatif de **262 Mio** peut être mis en pause puis repris. PALEOSTRATA vérifie le fichier et l’installe automatiquement. Les détails restent ensuite disponibles hors ligne.
 
-Vous pouvez aussi [télécharger le ZIP de la carte détaillée](https://github.com/Raphrase/STRATA/releases/download/map/Strata-Belgique.zip) et choisir **Importer la carte** dans PALEOSTRATA, sans décompresser le fichier.
+Vous pouvez aussi [télécharger le ZIP de la carte détaillée](https://github.com/Raphrase/PALEOSTRATA/releases/download/map/Strata-Belgique.zip) et choisir **Importer la carte** dans PALEOSTRATA, sans décompresser le fichier.
 
 ## Tenir son carnet de prospection
 
@@ -87,9 +87,9 @@ Vous pouvez aussi [télécharger le ZIP de la carte détaillée](https://github.
 
 ## Participer à la bêta
 
-<p align="center"><a href="https://github.com/Raphrase/STRATA/releases"><strong>Voir les versions Android disponibles</strong></a> · Android 8 ou plus récent</p>
+<p align="center"><a href="https://github.com/Raphrase/PALEOSTRATA/releases"><strong>Voir les versions Android disponibles</strong></a> · Android 8 ou plus récent</p>
 
-Essayez PALEOSTRATA sur un secteur que vous connaissez. Comparez le tracé d’un sentier, testez la carte en mode avion ou vérifiez une fiche géologique. Pour [signaler un problème sur GitHub](https://github.com/Raphrase/STRATA/issues), indiquez votre modèle de téléphone, votre version d’Android, les étapes suivies et le résultat obtenu. Les échanges sont publics. Pensez à masquer les coordonnées de vos sites.
+Essayez PALEOSTRATA sur un secteur que vous connaissez. Comparez le tracé d’un sentier, testez la carte en mode avion ou vérifiez une fiche géologique. Pour [signaler un problème sur GitHub](https://github.com/Raphrase/PALEOSTRATA/issues), indiquez votre modèle de téléphone, votre version d’Android, les étapes suivies et le résultat obtenu. Les échanges sont publics. Pensez à masquer les coordonnées de vos sites.
 
 Merci pour vos retours et bonne prospection !
 
@@ -110,7 +110,7 @@ Empreinte SHA-256 de PALEOSTRATA-0.2.1.apk
 
 `06e8358a267e1394c414143e120b480b1a0c589e9233e6e721f5f3452a7567a5`
 
-[Historique des versions](https://github.com/Raphrase/STRATA/releases)
+[Historique des versions](https://github.com/Raphrase/PALEOSTRATA/releases)
 
 </details>
 
