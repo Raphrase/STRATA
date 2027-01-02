@@ -1,15 +1,33 @@
 <h1 align="center">PALEOSTRATA · Cartographier. Prospecter. Découvrir.</h1>
 <p align="center">Cartographie géologique et prospection paléontologique en Belgique.</p>
-<p align="center"><strong>Android · Bêta v0.2.1 · Gratuite · Sans publicité, abonnement ni inscription</strong></p>
+<p align="center"><strong>Android · Bêta v0.2.2 · Gratuite · Sans publicité, abonnement ni inscription</strong></p>
 
 Repérez les formations susceptibles de contenir les fossiles que vous recherchez, comparez les cartes historiques au relief LiDAR et consignez vos observations sur le terrain.
 
 <p align="center">
-  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk"><img src="./telecharger.svg" width="344" alt="Télécharger PALEOSTRATA v0.2.1 pour Android"></a><br>
-  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk">PALEOSTRATA-0.2.1.apk</a> · 441,3 Mio · Android 8 ou plus récent
+  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.2/PALEOSTRATA-0.2.2.apk"><img src="./telecharger.svg" width="344" alt="Télécharger PALEOSTRATA v0.2.2 pour Android"></a><br>
+  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.2/PALEOSTRATA-0.2.2.apk">PALEOSTRATA-0.2.2.apk</a> · 441,5 Mio · Android 8 ou plus récent
 </p>
 
-> **Vous utilisez déjà STRATA ?** Gardez l’ancienne application et exportez votre carnet en JSON avant d’installer PALEOSTRATA. Les deux applications cohabitent. La v0.2.1 démarre avec un carnet vide et ne permet pas encore de réimporter vos observations.
+<p align="center"><a href="https://github.com/Raphrase/PALEOSTRATA/releases/tag/V0.2.2">Notes de version</a> · <a href="#informations-pratiques">Installation et licences</a></p>
+
+## Nouveautés de la v0.2.2
+
+**Votre carnet vous suit de STRATA à PALEOSTRATA.** Importez une sauvegarde JSON, vérifiez le bilan et ajoutez les fiches à votre carnet. L’outil est disponible dans les quatre langues de l’application. Le logo original à quatre strates retrouve sa place dans l’en-tête, sur l’écran d’accueil et sur l’icône Android aux coins arrondis.
+
+> **Déjà sur PALEOSTRATA v0.2.1 ?** Installez l’APK par-dessus votre version actuelle. Gardez l’application installée pour conserver vos données.
+
+<details>
+<summary><strong>Passer de STRATA à PALEOSTRATA ou restaurer une sauvegarde</strong></summary>
+
+1. Dans **STRATA**, terminez la trace GPS en cours, puis ouvrez **Carnet → JSON**. Conservez ce fichier de sauvegarde.
+2. Dans **PALEOSTRATA**, ouvrez **Carnet → Importer un carnet JSON** et choisissez le fichier exporté.
+3. Vérifiez le nombre d’observations, de photos et de traces. Touchez **Ajouter au carnet** pour confirmer.
+4. Contrôlez vos fiches et vos photos avant de supprimer l’ancienne application.
+
+Les fiches existantes sont conservées. Les doublons et les conflits d’identifiant sont comptés séparément et ignorés. Si un conflit apparaît, gardez le fichier d’origine pour retrouver la fiche écartée. La limite est de **64 Mio par fichier JSON**. Les formats GPX et KML servent uniquement à l’export.
+
+</details>
 
 <p align="center"><img src="./images/paleostrata.webp" width="760" alt="PALEOSTRATA · Cartographier. Prospecter. Découvrir."></p>
 
@@ -21,12 +39,20 @@ J’ai créé PALEOSTRATA pour répondre à deux questions que je me posais en p
 - **Quatre langues** pour l’interface, la visite, les groupes de fossiles et les principales aides de reconnaissance. PALEOSTRATA détecte la langue du téléphone et vous laisse choisir le français, le néerlandais, l’allemand ou l’anglais.
 - **Contraste renforcé** pour faciliter la lecture des couleurs, notamment en cas de daltonisme. Les noms de rues, les lieux-dits et les appellations géologiques conservent leur forme d’origine. Les notices scientifiques détaillées restent en français.
 
+En cas de difficulté avec les couches wallonnes en ligne, ouvrez **Guide → Diagnostic SPW**.
+
 ## Lire la géologie de la Belgique
 
 - Explorez les cartes de Wallonie, de Flandre et de Bruxelles. Affichez les failles et touchez une formation pour l’identifier lorsque les données le permettent.
 - Filtrez les terrains par **période, étage, formation ou sigle**. Réglez l’opacité pour garder les chemins et les repères visibles.
 - Consultez **1 776 entrées cartographiques correspondant à 488 sigles**. Les fiches présentent, selon la documentation disponible, l’âge, les roches, les fossiles signalés, les niveaux à examiner, les références et les limites de l’interprétation.
 - Repérez plus de **133 000 affleurements répertoriés en Wallonie**. Ils indiquent où la roche a été observée. Elle peut avoir été recouverte depuis.
+
+### Choisir les couches visibles
+
+Dans **Couches de la carte**, vous pouvez afficher ou masquer indépendamment les formations et sigles, les planches scannées du SPW, les affleurements, les débris et autres observations, les failles en pointillés, les réserves wallonnes et le Quaternaire flamand. Ajustez aussi les routes, les sentiers, les cours d’eau et les localités. Le mode **Contraste fort** affiche les affleurements en bleu.
+
+> Pour voir les sentiers et les affleurements, zoomez jusqu’à 8 mètres par pixel ou plus près.
 
 ## Chercher un fossile et afficher les terrains associés
 
@@ -66,8 +92,8 @@ Un creux visible sur une vieille carte correspond-il à une ancienne excavation 
 ## Se repérer et préparer une sortie
 
 - Recherchez une adresse, une localité, un lieu-dit ou des coordonnées GPS. Utilisez la cible pour vous recentrer sur votre position et **Ici** pour examiner le terrain.
-- Faites un **appui long** sur un emplacement pour accéder aux actions du point. Ouvrez **Google Street View** là où des images sont disponibles.
-- Enregistrez votre parcours GPS en gardant PALEOSTRATA au premier plan et l’écran allumé.
+- Faites un **appui long** sur un emplacement pour accéder aux actions du point. Copiez les coordonnées, mesurez la distance à vol d’oiseau depuis votre position, lancez un itinéraire dans Google Maps ou ouvrez **Google Street View** là où des images sont disponibles.
+- Enregistrez votre parcours GPS en gardant PALEOSTRATA au premier plan et l’écran allumé. La trace ignore les positions dont l’incertitude dépasse 50 mètres.
 - Affichez les hachures de **590 périmètres de réserves naturelles et forestières en Wallonie**. Un avertissement compare le centre de la carte et la dernière position GPS connue aux périmètres intégrés.
 
 ## Emporter les cartes hors connexion
@@ -82,19 +108,20 @@ Vous pouvez aussi [télécharger le ZIP de la carte détaillée](https://github.
 
 ## Tenir son carnet de prospection
 
-- Enregistrez un point à revisiter, une découverte ou une observation avec sa catégorie, sa position, sa formation géologique, une note et une photographie.
-- Retrouvez vos repères et vos parcours dans le carnet. Exportez vos données en **GPX, KML ou JSON**.
+- Enregistrez un point à revisiter, une découverte ou une observation avec sa catégorie, sa position, sa formation géologique, une note et une photographie. Les sept catégories proposées sont **À explorer**, **Fossile**, **Affleurement**, **Carrière**, **Terril**, **Champ** et **Sans trouvaille**.
+- Retrouvez vos repères et vos parcours dans le carnet. Ouvrez une fiche pour la situer sur la carte ou la supprimer. Exportez vos données en **GPX, KML ou JSON**.
+- Pour restaurer une sauvegarde, utilisez **Importer un carnet JSON**. Seul le JSON inclut les copies réduites de vos photos. La carte détaillée est indépendante de cette sauvegarde.
 - Vos observations restent sur votre téléphone. Vous choisissez les fichiers à partager et avec qui.
 
 **Prospection responsable.** Une formation, un affleurement ou un chemin visible sur la carte ne vaut pas autorisation d’accès, de fouille ou de prélèvement. L’inventaire des espaces protégés est partiel. Vérifiez la signalisation, les règles locales et les autorisations nécessaires.
 
 ## Participer à la bêta
 
-**Le développement des fonctionnalités prévues pour la première version est terminé.** La bêta v0.2.1 inaugure le nom PALEOSTRATA et une nouvelle icône. La phase de stabilisation se poursuit. Je cherche **25 bêta-testeurs** pour vérifier les cartes sur le terrain, repérer les bugs et tester l’application sur différents téléphones avant sa publication sur le Google Play Store.
+La v0.2.2 est en phase de stabilisation. Je cherche **25 bêta-testeurs** pour vérifier les cartes sur le terrain, repérer les bugs et tester l’application sur différents téléphones avant sa publication sur le Google Play Store.
 
 <p align="center">
-  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk"><img src="./telecharger.svg" width="344" alt="Télécharger PALEOSTRATA v0.2.1 pour Android"></a><br>
-  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk">PALEOSTRATA-0.2.1.apk</a> · 441,3 Mio · Android 8 ou plus récent
+  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.2/PALEOSTRATA-0.2.2.apk"><img src="./telecharger.svg" width="344" alt="Télécharger PALEOSTRATA v0.2.2 pour Android"></a><br>
+  <a href="https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.2/PALEOSTRATA-0.2.2.apk">PALEOSTRATA-0.2.2.apk</a> · 441,5 Mio · Android 8 ou plus récent
 </p>
 
 Essayez PALEOSTRATA sur un secteur que vous connaissez. Comparez le tracé d’un sentier, testez la carte en mode avion ou vérifiez une fiche géologique. Pour [signaler un problème sur GitHub](https://github.com/Raphrase/PALEOSTRATA/issues), indiquez votre modèle de téléphone, votre version d’Android, les étapes suivies et le résultat obtenu. Les échanges sont publics. Pensez à masquer les coordonnées de vos sites.
@@ -106,17 +133,19 @@ Créateur de PALEOSTRATA
 
 ## Informations pratiques
 
-<details>
-<summary><strong>Installer PALEOSTRATA v0.2.1</strong></summary>
+[Télécharger les crédits OpenStreetMap et la licence ODbL 1.0](https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.2/PALEOSTRATA-OSM-0.2.2.zip) · Archive facultative, sans carte à installer.
 
-1. Si vous utilisez la 0.2.0, gardez-la installée et exportez votre carnet en JSON par précaution. La nouvelle application ne récupère pas automatiquement vos notes, photos et parcours. La réimportation du JSON reste indisponible.
-2. [Téléchargez PALEOSTRATA-0.2.1.apk](https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.1/PALEOSTRATA-0.2.1.apk). Prévoyez au moins 3 Go libres et davantage pour la carte détaillée facultative.
+<details>
+<summary><strong>Installer PALEOSTRATA v0.2.2</strong></summary>
+
+1. Sauvegardez votre carnet en JSON. Si vous venez de STRATA, conservez l’ancienne application pendant le transfert.
+2. [Téléchargez PALEOSTRATA-0.2.2.apk](https://github.com/Raphrase/PALEOSTRATA/releases/download/V0.2.2/PALEOSTRATA-0.2.2.apk). Prévoyez au moins 3 Go libres et davantage pour la carte détaillée facultative.
 3. Ouvrez le fichier depuis **Téléchargements**. Si Android demande une autorisation d’installation, limitez-la à cette opération et retirez-la ensuite.
 4. Laissez l’application préparer les cartes, choisissez votre langue et lancez la visite guidée. Pour retrouver la carte détaillée, importez à nouveau son ZIP ou téléchargez-la dans l’application.
 
-Empreinte SHA-256 de PALEOSTRATA-0.2.1.apk
+Empreinte SHA-256 de PALEOSTRATA-0.2.2.apk
 
-`06e8358a267e1394c414143e120b480b1a0c589e9233e6e721f5f3452a7567a5`
+`c76f8675b883b14356d0061c8a43de24dad8d60da479518d23f0ea70b342ebf4`
 
 [Historique des versions](https://github.com/Raphrase/PALEOSTRATA/releases)
 
